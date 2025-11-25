@@ -50,11 +50,19 @@ _i
  ⸰
  S_j $$
 
-The equation above develops itself into an ordered sequence s_i \in [1, m] and f_j \in [1, n]. This lends the pair of composite functions RePy into mathematical formulation.
+The equation above develops itself into an ordered sequence 
+
+$$ s_i \in [1, m] $$ 
+
+and 
+
+$$ S_j \in [1, n]. $$ 
+
+This lends the pair of composite functions RePy into mathematical formulation.
 
 Threading. Writeat, w, and encryption, e, pair.
 
-$$ S_i^x = w ⸰ e $$
+$$ f_i^x = w ⸰ e $$
 
 Threading. Readat, r, and decrypt, d, pair.
 
