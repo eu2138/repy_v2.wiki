@@ -4,4 +4,4 @@ This fork of [RePy V2](https://github.com/SeattleTestbed/repy_v2) is focused on 
 
 I'm not going to reinvent another framework replacing CRUD - I'm focusing on certain mechanisms involved underneath a CRUD application which forms more secure applications without replacing existing ones found in industry. 
 
-Even though CRUD applications get a lot of flak especially for computer scientists, it's important to note that a lot of improvements have been in development over the years. 
+Even though CRUD applications get a lot of flak especially for computer scientists and even engineers in general, it's important to note that a lot of improvements have been in development over the years. 
